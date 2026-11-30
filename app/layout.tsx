@@ -52,7 +52,7 @@ export default async function RootLayout({
       addressRegion: "KwaZulu-Natal",
       addressCountry: "ZA"
     },
-    telephone: "+27333423861",
+    telephone: "+27722249399",
     email: "at21guesthouse@gmail.com",
     priceRange: formatRoomPriceRange(rooms) ?? undefined,
     checkinTime: checkIn.time24,
